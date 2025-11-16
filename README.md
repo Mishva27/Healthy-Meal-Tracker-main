@@ -24,7 +24,7 @@ Figma	UI/UX design prototyping
 Clone the repo:
 
 bash
-git clone https://github.com/NaumanSama742/Healthy-Meal-Tracker.git
+git clone https://github.com/Mishva27/Healthy-Meal-Tracker.git
 Open in Android Studio.
 
 Configure Firebase & Google Fit:
